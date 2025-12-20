@@ -7,7 +7,7 @@ import ru.examples.threads.service.MyServiceCallable;
 
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
-import java.util.stream.Collectors;
+
 
 @RestController
 public class MyControllerCallable {
